@@ -4,7 +4,7 @@ An interactive Gaming Store Sales Analysis and Executive Dashboard built using *
 
 ## 📊 Dashboard Preview
 
-![Gaming Store Executive Dashboard](gaming_store_dashboardjpg.jpeg)
+![Gaming Store Executive Dashboard](gaming_store_dashboard.jpg.jpeg)
 
 ## 📌 Project Overview
 
